@@ -1,0 +1,185 @@
+{
+  "name": "Text Swap Animation",
+  "slug": "text-swap-animation",
+  "version": 1,
+  "description": "Phrases swap with a clean two-layer flip — old rises and fades, new rises in from below. The cleanest possible rotator.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "swap",
+    "transition",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/text-swap-animation.png",
+  "install": {
+    "package": "@crazygl/hero-text-swap-animation"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "phrases",
+            "label": "Phrases (one per line)",
+            "type": "textarea",
+            "default": "Design intentional.\nShip ruthlessly.\nObsess the seams."
+          }
+        ]
+      },
+      {
+        "label": "Timing",
+        "fields": [
+          {
+            "id": "holdMs",
+            "label": "Hold (ms)",
+            "type": "slider",
+            "default": 1800,
+            "min": 200,
+            "max": 6000,
+            "step": 50,
+            "unit": "ms"
+          },
+          {
+            "id": "transitMs",
+            "label": "Transition (ms)",
+            "type": "slider",
+            "default": 480,
+            "min": 80,
+            "max": 1500,
+            "step": 10,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 88,
+            "min": 18,
+            "max": 200,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "maxWidth",
+            "label": "Max width",
+            "type": "slider",
+            "default": 540,
+            "min": 200,
+            "max": 1600,
+            "step": 10,
+            "unit": "px",
+            "description": "Wrap phrases at this width. Smaller values force the text onto multiple lines; the slot height grows to fit the tallest phrase."
+          },
+          {
+            "id": "textAlign",
+            "label": "Alignment",
+            "type": "select",
+            "default": "left",
+            "options": [
+              {
+                "label": "Left",
+                "value": "left"
+              },
+              {
+                "label": "Center",
+                "value": "center"
+              },
+              {
+                "label": "Right",
+                "value": "right"
+              }
+            ]
+          },
+          {
+            "id": "lineHeight",
+            "label": "Line height",
+            "type": "slider",
+            "default": 1.1,
+            "min": 0.9,
+            "max": 1.8,
+            "step": 0.02
+          },
+          {
+            "id": "letterSpacing",
+            "label": "Letter spacing",
+            "type": "slider",
+            "default": -0.02,
+            "min": -0.05,
+            "max": 0.2,
+            "step": 0.005,
+            "unit": "em"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 700,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}

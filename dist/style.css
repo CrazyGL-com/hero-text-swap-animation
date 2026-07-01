@@ -1,0 +1,19 @@
+crazygl-hero[data-crazygl="text-swap-animation"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="text-swap-animation"] .crazygl-tsw-wrap { width: 100%; display: flex; justify-content: center; }
+/* Inline-grid with both layers sharing the same cell so the slot's
+   intrinsic height tracks whichever phrase is currently tallest after
+   wrapping. Cleaner than the previous `position: absolute; top: 0`
+   layout because it lets multi-line phrases wrap to maxWidth without
+   collapsing the slot. */
+crazygl-hero[data-crazygl="text-swap-animation"] .crazygl-tsw-slot {
+	display: inline-grid;
+	grid-template-areas: "stack";
+	box-sizing: border-box;
+	width: 100%;
+}
+crazygl-hero[data-crazygl="text-swap-animation"] .crazygl-tsw-a,
+crazygl-hero[data-crazygl="text-swap-animation"] .crazygl-tsw-b {
+	grid-area: stack;
+	display: block;
+	will-change: transform, opacity;
+}
